@@ -1,4 +1,4 @@
-[![Awesome badge](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,956 | 🐛 103 | 📅 2026-09-02
+[![Awesome badge](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,649 | 🐛 102 | 📅 2026-09-02
 
 # Awesome Platform Engineering with stars
 
@@ -49,7 +49,7 @@ A curated list of tools and resources for Platform Engineering.
 * [Port- A No-Code Developer Portal](https://getport.io/)
 * [Stoplight - API Design, Testing, and Documentation](https://stoplight.io/)
 * [Roadie - SaaS-based Internal Developer Portal](https://roadie.io)
-* [Oxynote - Self-hosted team wiki with live Prometheus and SQL charts inside runbooks, and pull-request-style reviews for docs.](https://github.com/oxynote/oxynote) ⭐ 712 | 🐛 121 | 🌐 Go | 📅 2026-11-29
+* [Oxynote - Self-hosted team wiki with live Prometheus and SQL charts inside runbooks, and pull-request-style reviews for docs.](https://github.com/oxynote/oxynote) ⭐ 717 | 🐛 124 | 🌐 Go | 📅 2026-11-30
 
 ## Tooling— Internal Developer Platforms
 
@@ -66,9 +66,9 @@ A curated list of tools and resources for Platform Engineering.
 
 ## Tooling— Frontend
 
-* [Ant Design- An enterprise-class UI design language and React UI library](https://github.com/ant-design/ant-design) ⭐ 100,422 | 🐛 1,157 | 🌐 TypeScript | 📅 2026-11-29
-* [commander.js- nNode.js CLI development framework](https://github.com/tj/commander.js/) ⭐ 28,474 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-27
-* [Capacitor- cross-platform web apps building framework](https://github.com/ionic-team/capacitor) ⭐ 17,164 | 🐛 154 | 🌐 TypeScript | 📅 2026-11-28
+* [Ant Design- An enterprise-class UI design language and React UI library](https://github.com/ant-design/ant-design) ⭐ 100,445 | 🐛 1,162 | 🌐 TypeScript | 📅 2026-12-01
+* [commander.js- nNode.js CLI development framework](https://github.com/tj/commander.js/) ⭐ 28,476 | 🐛 12 | 🌐 JavaScript | 📅 2026-12-01
+* [Capacitor- cross-platform web apps building framework](https://github.com/ionic-team/capacitor) ⭐ 17,183 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-30
 * [Storybook](https://storybook.js.org/)
 * [Radix UI- unstyled, accessible components](https://www.radix-ui.com/)
 * [daisyUI- Tailwind CSS based components](https://daisyui.com/)
@@ -77,8 +77,8 @@ A curated list of tools and resources for Platform Engineering.
 ## Tooling— Feature flags, environments and change management
 
 * [LocalStack- A fully functional local AWS cloud stack](https://github.com/localstack/localstack) ⚠️ Archived
-* [Update NPM, pip, Gem etc. dependencies](https://github.com/renovatebot/renovate) ⭐ 23,331 | 🐛 1,593 | 🌐 TypeScript | 📅 2026-11-29
-* [Upgrade JavaScript or TypeScript codebases](https://github.com/facebook/jscodeshift) ⭐ 10,050 | 🐛 167 | 🌐 JavaScript | 📅 2026-11-14
+* [Update NPM, pip, Gem etc. dependencies](https://github.com/renovatebot/renovate) ⭐ 23,350 | 🐛 1,586 | 🌐 TypeScript | 📅 2026-12-01
+* [Upgrade JavaScript or TypeScript codebases](https://github.com/facebook/jscodeshift) ⭐ 10,051 | 🐛 167 | 🌐 JavaScript | 📅 2026-11-14
 * [ConfigCat - Privacy-first feature flag service](https://configcat.com/)
 * [OpenFeature - community-developed specification to standardise feature flag management](https://github.com/open-feature#welcome-to-the-openfeature-project-)
 * [Launchdarkly- feature flags paid service](https://launchdarkly.com/)
@@ -93,11 +93,11 @@ A curated list of tools and resources for Platform Engineering.
 
 ## Tooling— Infrastructure and Artifacts Management
 
-* [Verdaccio- a simple, zero-config npm registry](https://github.com/verdaccio/verdaccio) ⭐ 18,024 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-29
-* [Terragrunt for deployment environments (dev/staging/prod) and other features](https://github.com/gruntwork-io/terragrunt) ⭐ 9,942 | 🐛 211 | 🌐 Go | 📅 2026-11-29
-* [Terrateam - GitOps-first open-source IaC automation for Terraform, OpenTofu, and more](https://github.com/terrateamio/terrateam) ⭐ 1,331 | 🐛 119 | 🌐 OCaml | 📅 2026-11-28
+* [Verdaccio- a simple, zero-config npm registry](https://github.com/verdaccio/verdaccio) ⭐ 18,024 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-01
+* [Terragrunt for deployment environments (dev/staging/prod) and other features](https://github.com/gruntwork-io/terragrunt) ⭐ 9,944 | 🐛 201 | 🌐 Go | 📅 2026-11-30
+* [Terrateam - GitOps-first open-source IaC automation for Terraform, OpenTofu, and more](https://github.com/terrateamio/terrateam) ⭐ 1,332 | 🐛 117 | 🌐 OCaml | 📅 2026-11-30
 * [Artpie- open source artifact management alternative for Artifactory, Nexus etc.](https://github.com/artipie/artipie) ⭐ 695 | 🐛 88 | 🌐 Java | 📅 2026-11-17
-* [Kumoss - Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated Terraform/OpenTofu pull requests with drift reconciled](https://github.com/InditexTech/kumoss) ⭐ 156 | 🐛 46 | 🌐 Python | 📅 2026-11-27
+* [Kumoss - Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated Terraform/OpenTofu pull requests with drift reconciled](https://github.com/InditexTech/kumoss) ⭐ 156 | 🐛 33 | 🌐 Python | 📅 2026-11-30
 * [Atlantis - Terraform Pull Request Automation](https://www.runatlantis.io/)
 * [Jenkins Pipelines as Code](https://www.jenkins.io/doc/book/pipeline-as-code/)
 * [AWS Proton- Self-service infrastructure templates](https://aws.amazon.com/proton/)
@@ -106,11 +106,11 @@ A curated list of tools and resources for Platform Engineering.
 
 ## Tooling— Security and Policies
 
-* [kube-bench checks whether Kubernetes security is aording to CIS K8S Benchmark](https://github.com/aquasecurity/kube-bench) ⭐ 8,276 | 🐛 115 | 🌐 Go | 📅 2026-11-23
-* [tfsec- Terraform code security scanner](https://github.com/aquasecurity/tfsec) ⭐ 7,055 | 🐛 18 | 🌐 Go | 📅 2026-03-25
+* [kube-bench checks whether Kubernetes security is aording to CIS K8S Benchmark](https://github.com/aquasecurity/kube-bench) ⭐ 8,276 | 🐛 114 | 🌐 Go | 📅 2026-11-30
+* [tfsec- Terraform code security scanner](https://github.com/aquasecurity/tfsec) ⭐ 7,057 | 🐛 18 | 🌐 Go | 📅 2026-03-25
 * [terrascan- detect compliance and security violations in IaC/Terraform](https://github.com/tenable/terrascan) ⚠️ Archived
-* [KICS by Checkmarx- detect security vulnerabilities, compliance issues, and infrastructure misconfigurations](https://github.com/Checkmarx/kics) ⭐ 2,754 | 🐛 346 | 🌐 Open Policy Agent | 📅 2026-11-27
-* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,322 | 🐛 6 | 🌐 Python | 📅 2026-11-22 - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
+* [KICS by Checkmarx- detect security vulnerabilities, compliance issues, and infrastructure misconfigurations](https://github.com/Checkmarx/kics) ⭐ 2,756 | 🐛 347 | 🌐 Open Policy Agent | 📅 2026-11-27
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,332 | 🐛 6 | 🌐 Python | 📅 2026-11-22 - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 * [Secure the software supply chain for OPA policies](https://github.com/opcr-io/policy) ⭐ 263 | 🐛 7 | 🌐 Go | 📅 2026-11-14
 * [Semgrep security simple static analysis](https://semgrep.dev/)
 * [Checkov Policy-as-code](https://www.checkov.io/)
@@ -118,11 +118,11 @@ A curated list of tools and resources for Platform Engineering.
 
 ## Tooling— Kubernetes, PAAS and Cloud services
 
-* [Radar](https://github.com/skyhook-io/radar) ⭐ 4,277 | 🐛 132 | 🌐 Go | 📅 2026-11-29 - Open-source Kubernetes visibility tool for topology, events, resources, Helm, GitOps, traffic, cost, audit, access control, and MCP for AI tools.
-* [Cloud in a Bottle](https://github.com/cloud-in-a-bottle/cloud-in-a-bottle) ⭐ 1,249 | 🐛 7 | 🌐 Python | 📅 2026-11-24 - Deploy apps from Git repos as rootless Podman containers on a server you control, with per-app subdomains and custom TCP/UDP ports.
-* [Alien](https://github.com/alienplatform/alien) ⭐ 256 | 🐛 84 | 🌐 Rust | 📅 2026-11-29 - Deploys and operates software in customers' AWS, Google Cloud, Azure and on-prem environments, with updates, logs and remote commands over an outbound-only connection.
-* [Agyn](https://github.com/agynio/platform) ⭐ 243 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-19 - Kubernetes-native agent orchestration platform with Terraform-managed configuration (agents-as-code), audit logs, and scale-to-zero execution.
-* [KubeStellar Console - Multi-cluster Kubernetes dashboard with AI-powered operations and real-time observability](https://github.com/kubestellar/console) ⭐ 155 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-29
+* [Radar](https://github.com/skyhook-io/radar) ⭐ 4,305 | 🐛 133 | 🌐 Go | 📅 2026-12-01 - Open-source Kubernetes visibility tool for topology, events, resources, Helm, GitOps, traffic, cost, audit, access control, and MCP for AI tools.
+* [Cloud in a Bottle](https://github.com/cloud-in-a-bottle/cloud-in-a-bottle) ⭐ 1,250 | 🐛 7 | 🌐 Python | 📅 2026-11-24 - Deploy apps from Git repos as rootless Podman containers on a server you control, with per-app subdomains and custom TCP/UDP ports.
+* [Alien](https://github.com/alienplatform/alien) ⭐ 256 | 🐛 88 | 🌐 Rust | 📅 2026-12-01 - Deploys and operates software in customers' AWS, Google Cloud, Azure and on-prem environments, with updates, logs and remote commands over an outbound-only connection.
+* [Agyn](https://github.com/agynio/platform) ⭐ 244 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-19 - Kubernetes-native agent orchestration platform with Terraform-managed configuration (agents-as-code), audit logs, and scale-to-zero execution.
+* [KubeStellar Console - Multi-cluster Kubernetes dashboard with AI-powered operations and real-time observability](https://github.com/kubestellar/console) ⭐ 155 | 🐛 98 | 🌐 TypeScript | 📅 2026-12-01
 * [Nife CLI](https://github.com/nifetency/nife-release) ⭐ 52 | 🐛 0 | 📅 2026-11-12 - CLI for the Nife platform to deploy, manage and scale applications across cloud, on-premises and edge infrastructure from one control plane.
 * [Dokku- Open source PAAS alternative to Heroku](https://dokku.com/)
 * [Peon- Open source self-hosted Docker PaaS alternative to Vercel/Heroku](https://peon.sh/)
@@ -139,29 +139,29 @@ A curated list of tools and resources for Platform Engineering.
 
 ## Tooling— Service mesh, API Gateway and App Proxies
 
-* [BunkerWeb](https://github.com/bunkerity/bunkerweb) ⭐ 11,337 | 🐛 196 | 🌐 Python | 📅 2026-11-27 - Open-source Web Application Firewall and reverse proxy.
+* [BunkerWeb](https://github.com/bunkerity/bunkerweb) ⭐ 11,343 | 🐛 198 | 🌐 Python | 📅 2026-11-30 - Open-source Web Application Firewall and reverse proxy.
 * [Istio- open source service mesh](https://istio.io/)
 * [Kong- API Gateway and Service Connectivity Platform](https://konghq.com/)
 * [Traefik- Cloud Native Application Proxy](https://traefik.io/)
 
 ## Tooling— Testing and Metrics
 
-* [k6- performance/load testing tool](https://github.com/grafana/k6) ⭐ 32,437 | 🐛 776 | 🌐 Go | 📅 2026-11-29
-* [ddosify- performance testing platform](https://github.com/ddosify/ddosify) ⭐ 8,511 | 🐛 26 | 🌐 Go | 📅 2026-11-23
-* [Awesome Test Automation- a list of test automation frameworks, tools etc.](https://github.com/atinfo/awesome-test-automation) ⭐ 7,235 | 🐛 188 | 📅 2025-11-28
-* [OrcaReplay- record an agent or service run at its LLM-provider boundary and replay it offline, with no provider call and no API key](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,251 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01
+* [k6- performance/load testing tool](https://github.com/grafana/k6) ⭐ 32,449 | 🐛 773 | 🌐 Go | 📅 2026-12-01
+* [ddosify- performance testing platform](https://github.com/ddosify/ddosify) ⭐ 8,510 | 🐛 26 | 🌐 Go | 📅 2026-11-30
+* [Awesome Test Automation- a list of test automation frameworks, tools etc.](https://github.com/atinfo/awesome-test-automation) ⭐ 7,236 | 🐛 191 | 📅 2025-11-28
+* [OrcaReplay- record an agent or service run at its LLM-provider boundary and replay it offline, with no provider call and no API key](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,257 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01
 * [Hydra Lab: build your intelligent cloud testing system](https://github.com/microsoft/HydraLab) ⭐ 1,031 | 🐛 62 | 🌐 Java | 📅 2026-11-05
 * [SonarQube- continuous code quality inspection](https://www.sonarsource.com/products/sonarqube/)
 * [Swarmia- tools to gather and improve engineering and DORA metrics](https://www.swarmia.com/product/objections/)
 
 ## Tooling— Observability and Cost Optimization
 
-* [SigNoz- an open-source alternative to DataDog, NewRelic, etc.](https://github.com/signoz/signoz) ⭐ 32,760 | 🐛 1,665 | 🌐 TypeScript | 📅 2026-11-29
-* [Apache SkyWalking — Application Performance Monitoring](https://github.com/apache/skywalking) ⭐ 25,037 | 🐛 37 | 🌐 Java | 📅 2026-11-27
-* [Jaeger CNCF- a Distributed Tracing Platform](https://github.com/jaegertracing/jaeger) ⭐ 23,462 | 🐛 598 | 🌐 Go | 📅 2026-11-28
-* [Fluentd CNCF: Unified Logging Layer](https://github.com/fluent/fluentd) ⭐ 13,628 | 🐛 145 | 🌐 Ruby | 📅 2026-11-29
-* [Infracost- cost estimates for Terraform](https://github.com/infracost/infracost) ⭐ 12,634 | 🐛 2 | 🌐 Go | 📅 2026-11-27
-* [OpenCost — open source cost monitoring tool for Kubernetes](https://github.com/opencost/opencost) ⭐ 6,836 | 🐛 385 | 🌐 Go | 📅 2026-11-25
+* [SigNoz- an open-source alternative to DataDog, NewRelic, etc.](https://github.com/signoz/signoz) ⭐ 32,772 | 🐛 1,662 | 🌐 TypeScript | 📅 2026-12-01
+* [Apache SkyWalking — Application Performance Monitoring](https://github.com/apache/skywalking) ⭐ 25,039 | 🐛 40 | 🌐 Java | 📅 2026-11-27
+* [Jaeger CNCF- a Distributed Tracing Platform](https://github.com/jaegertracing/jaeger) ⭐ 23,471 | 🐛 587 | 🌐 Go | 📅 2026-12-01
+* [Fluentd CNCF: Unified Logging Layer](https://github.com/fluent/fluentd) ⭐ 13,631 | 🐛 130 | 🌐 Ruby | 📅 2026-12-01
+* [Infracost- cost estimates for Terraform](https://github.com/infracost/infracost) ⭐ 12,632 | 🐛 2 | 🌐 Go | 📅 2026-11-27
+* [OpenCost — open source cost monitoring tool for Kubernetes](https://github.com/opencost/opencost) ⭐ 6,838 | 🐛 389 | 🌐 Go | 📅 2026-12-01
 * [AgentWatch - Multi-agent observability with cascade failure detection and fleet heartbeats](https://github.com/nicofains1/agentwatch) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-04-16
 * [Netdata- Open-source infrastructure monitoring](https://www.netdata.cloud/)
 * [Sentry- error monitoring](https://sentry.io/)
@@ -171,12 +171,12 @@ A curated list of tools and resources for Platform Engineering.
 
 ## Tooling— Authentication and Authorization
 
-* [SuperTokens- Open Source User Authentication](https://github.com/supertokens/supertokens-core) ⭐ 15,344 | 🐛 157 | 🌐 Java | 📅 2026-11-27
-* [Casdoor- IAM/SSO platform with web UI](https://github.com/casdoor/casdoor) ⭐ 14,982 | 🐛 92 | 🌐 Go | 📅 2026-11-28
-* [CAS- Central Authentication Service](https://github.com/apereo/cas) ⭐ 11,406 | 🐛 9 | 🌐 Java | 📅 2026-11-26
-* [Permify- open-source authorization service](https://github.com/Permify/permify) ⭐ 5,976 | 🐛 101 | 🌐 Go | 📅 2026-11-26
-* [Ory Keto- Open-source implementation of "Zanzibar: Google's Authorization System"](https://github.com/ory/keto) ⭐ 5,423 | 🐛 78 | 🌐 Go | 📅 2026-09-04
-* [Topaz- Combining the best of OPA and Zanzibar](https://github.com/aserto-dev/topaz) ⭐ 1,370 | 🐛 10 | 🌐 Go | 📅 2026-11-29
+* [SuperTokens- Open Source User Authentication](https://github.com/supertokens/supertokens-core) ⭐ 15,342 | 🐛 157 | 🌐 Java | 📅 2026-11-27
+* [Casdoor- IAM/SSO platform with web UI](https://github.com/casdoor/casdoor) ⭐ 14,994 | 🐛 90 | 🌐 Go | 📅 2026-12-01
+* [CAS- Central Authentication Service](https://github.com/apereo/cas) ⭐ 11,408 | 🐛 11 | 🌐 Java | 📅 2026-11-30
+* [Permify- open-source authorization service](https://github.com/Permify/permify) ⭐ 5,976 | 🐛 104 | 🌐 Go | 📅 2026-12-01
+* [Ory Keto- Open-source implementation of "Zanzibar: Google's Authorization System"](https://github.com/ory/keto) ⭐ 5,424 | 🐛 78 | 🌐 Go | 📅 2026-09-04
+* [Topaz- Combining the best of OPA and Zanzibar](https://github.com/aserto-dev/topaz) ⭐ 1,370 | 🐛 11 | 🌐 Go | 📅 2026-11-29
 * [Permit.io - Authorization as a service with a no-code UI](https://permit.io/)
 
 ## YouTube channels and Videos
@@ -226,7 +226,7 @@ A curated list of tools and resources for Platform Engineering.
 
 ## Miscellaneous and Related
 
-* [DevSecOps resources and tooling](https://github.com/TaptuIT/awesome-devsecops/) ⭐ 1,766 | 🐛 51 | 📅 2024-08-02
+* [DevSecOps resources and tooling](https://github.com/TaptuIT/awesome-devsecops/) ⭐ 1,765 | 🐛 51 | 📅 2024-08-02
 * [Platform Engineering list](https://github.com/toptechevangelist/awesome-platform-engineering) ⭐ 245 | 🐛 11 | 📅 2026-11-18
 * [Cloud Native Interactive Landscape](https://landscape.cncf.io/)
 * [Platformengineering.org tooling list](https://platformengineering.org/platform-tooling)
@@ -236,4 +236,4 @@ A curated list of tools and resources for Platform Engineering.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
